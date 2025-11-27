@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+header{
+    background-color: blanchedalmond;
+    height: 10vh;
+    width: 45%;
+}
+
+nav{
+    background-color: gray;
+    height: 10vh;
+    width: 45%;
+}
+
+main{
+    display: flex;
+    flex-direction: row;
+    background-color: aqua;
+    width: 45%;
+    height: 30vh;
+}
+
+.left{
+    background-color: chocolate;
+    height: 20vh;
+    width: 70%;
+    margin-left: 40px;
+    margin-top: 40px;
+}
+
+.right{
+    background-color: darkslategray;
+    height: 20vh;
+    width: 30%;
+    margin-top: 40px;
+    margin-right: 40px;
+}
+
+footer{
+    background-color: darkgoldenrod;
+    width: 45%;
+    height: 10vh;
+}
